@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="215" viewBox="0 0 560 215" role="img" aria-label="Tretboot GitHub Stats">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="315" y="64" width="215" height="10" rx="5" ry="5"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .sub { font: 500 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .section { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .label { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .value { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f0f6fc; }
+    .lang { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .lang-pct { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b949e; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="559" height="214" rx="10" ry="10" fill="url(#bg)" stroke="#30363d"/>
+
+  <text x="24" y="34" class="title">Tretboot · GitHub Stats</text>
+  <text x="536" y="34" class="sub" text-anchor="end">Updated 2026-12-17</text>
+  <line x1="24" y1="46" x2="536" y2="46" stroke="#21262d" stroke-width="1"/>
+
+  <circle cx="28" cy="70" r="3.5" fill="#58a6ff"/><text x="42" y="74" class="label">Commits (12m)</text><text x="275" y="74" class="value" text-anchor="end">138</text><circle cx="28" cy="94" r="3.5" fill="#3fb950"/><text x="42" y="98" class="label">Pull Requests</text><text x="275" y="98" class="value" text-anchor="end">31 (23 merged)</text><circle cx="28" cy="118" r="3.5" fill="#d29922"/><text x="42" y="122" class="label">Issues</text><text x="275" y="122" class="value" text-anchor="end">15</text><circle cx="28" cy="142" r="3.5" fill="#a371f7"/><text x="42" y="146" class="label">Public Repos</text><text x="275" y="146" class="value" text-anchor="end">46 (19 original)</text><circle cx="28" cy="166" r="3.5" fill="#f0883e"/><text x="42" y="170" class="label">Total Stars</text><text x="275" y="170" class="value" text-anchor="end">2</text>
+
+  <line x1="295" y1="56" x2="295" y2="193" stroke="#21262d" stroke-width="1"/>
+
+  <text x="315" y="58" class="section">Top Languages (original repos)</text>
+  <rect x="315" y="64" width="215" height="10" rx="5" ry="5" fill="#21262d"/>
+  <g clip-path="url(#bar-clip)">
+    <rect x="315.0" y="64" width="99.2" height="10" fill="#3572A5"/><rect x="414.2" y="64" width="66.2" height="10" fill="#f1e05a"/><rect x="480.4" y="64" width="16.5" height="10" fill="#f34b7d"/><rect x="496.9" y="64" width="16.5" height="10" fill="#5e5086"/><rect x="513.5" y="64" width="16.5" height="10" fill="#6E4C13"/>
+  </g>
+  <circle cx="321" cy="94" r="4" fill="#3572A5"/><text x="333" y="98" class="lang">Python</text><text x="530" y="98" class="lang-pct" text-anchor="end">46%</text><circle cx="321" cy="114" r="4" fill="#f1e05a"/><text x="333" y="118" class="lang">JavaScript</text><text x="530" y="118" class="lang-pct" text-anchor="end">31%</text><circle cx="321" cy="134" r="4" fill="#f34b7d"/><text x="333" y="138" class="lang">C++</text><text x="530" y="138" class="lang-pct" text-anchor="end">8%</text><circle cx="321" cy="154" r="4" fill="#5e5086"/><text x="333" y="158" class="lang">Haskell</text><text x="530" y="158" class="lang-pct" text-anchor="end">8%</text><circle cx="321" cy="174" r="4" fill="#6E4C13"/><text x="333" y="178" class="lang">Assembly</text><text x="530" y="178" class="lang-pct" text-anchor="end">8%</text>
+</svg>
