@@ -21,10 +21,10 @@
   <rect x="0.5" y="0.5" width="559" height="214" rx="10" ry="10" fill="url(#bg)" stroke="#30363d"/>
 
   <text x="24" y="34" class="title">Tretboot · GitHub Stats</text>
-  <text x="536" y="34" class="sub" text-anchor="end">Updated 2026-12-24</text>
+  <text x="536" y="34" class="sub" text-anchor="end">Updated 2026-12-25</text>
   <line x1="24" y1="46" x2="536" y2="46" stroke="#21262d" stroke-width="1"/>
 
-  <circle cx="28" cy="70" r="3.5" fill="#58a6ff"/><text x="42" y="74" class="label">Commits (12m)</text><text x="275" y="74" class="value" text-anchor="end">185</text><circle cx="28" cy="94" r="3.5" fill="#3fb950"/><text x="42" y="98" class="label">Pull Requests</text><text x="275" y="98" class="value" text-anchor="end">58 (41 merged)</text><circle cx="28" cy="118" r="3.5" fill="#d29922"/><text x="42" y="122" class="label">Issues</text><text x="275" y="122" class="value" text-anchor="end">17</text><circle cx="28" cy="142" r="3.5" fill="#a371f7"/><text x="42" y="146" class="label">Public Repos</text><text x="275" y="146" class="value" text-anchor="end">49 (19 original)</text><circle cx="28" cy="166" r="3.5" fill="#f0883e"/><text x="42" y="170" class="label">Total Stars</text><text x="275" y="170" class="value" text-anchor="end">3</text>
+  <circle cx="28" cy="70" r="3.5" fill="#58a6ff"/><text x="42" y="74" class="label">Commits (12m)</text><text x="275" y="74" class="value" text-anchor="end">211</text><circle cx="28" cy="94" r="3.5" fill="#3fb950"/><text x="42" y="98" class="label">Pull Requests</text><text x="275" y="98" class="value" text-anchor="end">62 (45 merged)</text><circle cx="28" cy="118" r="3.5" fill="#d29922"/><text x="42" y="122" class="label">Issues</text><text x="275" y="122" class="value" text-anchor="end">21</text><circle cx="28" cy="142" r="3.5" fill="#a371f7"/><text x="42" y="146" class="label">Public Repos</text><text x="275" y="146" class="value" text-anchor="end">49 (19 original)</text><circle cx="28" cy="166" r="3.5" fill="#f0883e"/><text x="42" y="170" class="label">Total Stars</text><text x="275" y="170" class="value" text-anchor="end">3</text>
 
   <line x1="295" y1="56" x2="295" y2="193" stroke="#21262d" stroke-width="1"/>
 
