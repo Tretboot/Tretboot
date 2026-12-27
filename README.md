@@ -45,8 +45,7 @@
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/solo_wing_1990/master/site/wiki_crew_room.png" alt="solo_wing_1990 crew room" width="300"/><br/><sub><b>solo_wing_1990</b> · Crew quarters</sub></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/37165913/231386726-c627a0d7-1bcf-4b4c-82b1-8c4ae4d04a32.png" alt="PyPseudocode running" width="300"/><br/><sub><b>PyPseudocode</b> · the 2023 AI experiment, still running</sub></td>
-    <td align="center"><img src="https://user-images.githubusercontent.com/37165913/233214191-554f318b-7bc9-4cb5-9dd4-dc9d89b5003b.png" alt="PyPseudocode generated pseudocode" width="300"/><br/><sub><b>PyPseudocode</b> · AI-generated pseudocode output</sub></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/37165913/233214191-554f318b-7bc9-4cb5-9dd4-dc9d89b5003b.png" alt="PyPseudocode running" width="300"/><br/><sub><b>PyPseudocode</b> · the 2023 AI experiment, still running</sub></td>
   </tr>
 </table>
 
