@@ -8,29 +8,47 @@
 
 ---
 
-## 🚩 Flagship: STRUDELFORCE
+## 🛰️ Current Focus: SGC-Command
 
-**[STRUDELFORCE](https://github.com/Tretboot/STRUDELFORCE)** — a 50 Hz fixed-point retro action game (a Turrican homage) with 2.5D voxel graphics and a hybrid sound engine (TFMX, MOD, Strudel) for **Commodore Amiga 500 & PC**, written in C.
+**[SGC-Command](https://github.com/Tretboot/SGC-Command)** — an experimental, fan-made Stargate tactical strategy game where I'm investing the most work right now. Manage the 28 subterranean levels of the Cheyenne Mountain Complex, assign room staff, lead SG teams through the Stargate to canonical planets, and fight turn-based battles on hex/3D-voxel grids.
+
+[![Stack: Vanilla HTML5 + JS, zero build](https://img.shields.io/badge/Stack-Vanilla%20HTML5%20%2B%20JS%20%C2%B7%20Zero%20Build-orange?style=flat&logo=javascript&logoColor=white)](https://github.com/Tretboot/SGC-Command)
+[![Languages: 9](https://img.shields.io/badge/i18n-9%20Languages-blue?style=flat)](https://github.com/Tretboot/SGC-Command)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-green?style=flat)](https://github.com/Tretboot/SGC-Command/blob/main/LICENSE)
+
+- 🎵 **Strudel live-coding sound engine** — a retro Winamp-style workstation where the algorithmic music code is visible and mutable in real time, with hardware WebMIDI learn.
+- 🖥️ **Triple-mode rendering** — pixel-voxel isometric, ASCII-3D terminal rasterizer, and classic 2D top-down, switchable instantly.
+- 🚀 **Blender-MCP ship pipeline** — boxel voxel kits for Ha'tak, Death Glider, F-302 & BC-304 rendered in an in-game 3D hangar.
+- 🧪 **Born as an AI study** — the repo is an empirical case study (Universität Osnabrück, Cognitive Science) of multi-agent, multi-model software engineering across six development phases.
+
+▶️ Play offline: open `index.html` — no server, no build. [Releases & downloads](https://github.com/Tretboot/SGC-Command/releases)
+
+---
+
+## 🕹️ Projects
+
+- [**STRUDELFORCE**](https://github.com/Tretboot/STRUDELFORCE) — 50 Hz fixed-point retro action game (Turrican homage) with 2.5D voxel graphics and hybrid TFMX/MOD/Strudel sound for Commodore Amiga 500 & PC, written in C — [v0.3.1 release](https://github.com/Tretboot/STRUDELFORCE/releases/tag/v0.3.1) with a bootable A500 floppy image.
+- [**solo_wing_1990**](https://github.com/Tretboot/solo_wing_1990) — 1990s Wing Commander–inspired browser space shooter with 9 flyable cockpits and 80-view ship atlases.
+- [**Amiga-Scrolltext-Demo**](https://github.com/Tretboot/Amiga-Scrolltext-Demo) — classic smooth scroller in 68000 Assembly.
+- [**HexSnake**](https://github.com/Tretboot/HexSnake) — Snake on a hexagonal playfield.
+- [**Schmuggler**](https://github.com/Tretboot/Schmuggler) — Star Wars–style smuggling game in Python.
+
+---
+
+## 📸 Screenshot Gallery
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/STRUDELFORCE/master/docs/img/amiga_gameplay_a500.png" alt="STRUDELFORCE on Amiga 500 (WinUAE, OCS)" width="340"/><br/><sub>Amiga 500 · 320×256 @ 50 Hz PAL (OCS)</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/STRUDELFORCE/master/docs/img/pc_gameplay.png" alt="STRUDELFORCE on PC (2.5D voxel engine)" width="340"/><br/><sub>PC · 1280×720 2.5D voxel projection</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/SGC-Command/main/blog/screenshots/promo_sg1_vor_dem_tor.png" alt="SG-1 before the Stargate" width="300"/><br/><sub><b>SGC-Command</b> · SG-1 before the active Stargate</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/SGC-Command/main/blog/screenshots/ship_hatak_hangar.png" alt="Ha'tak mothership boxel kit" width="300"/><br/><sub><b>SGC-Command</b> · Ha'tak hangar (Blender-MCP boxels)</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/STRUDELFORCE/main/docs/img/level_2_machine_factory.png" alt="STRUDELFORCE machine factory level" width="300"/><br/><sub><b>STRUDELFORCE</b> · Machine Factory level</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/solo_wing_1990/master/site/wiki_crew_room.png" alt="solo_wing_1990 crew room" width="300"/><br/><sub><b>solo_wing_1990</b> · Crew quarters</sub></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/37165913/231386726-c627a0d7-1bcf-4b4c-82b1-8c4ae4d04a32.png" alt="PyPseudocode running" width="300"/><br/><sub><b>PyPseudocode</b> · the 2023 AI experiment, still running</sub></td>
+    <td align="center"><img src="https://user-images.githubusercontent.com/37165913/233214191-554f318b-7bc9-4cb5-9dd4-dc9d89b5003b.png" alt="PyPseudocode generated pseudocode" width="300"/><br/><sub><b>PyPseudocode</b> · AI-generated pseudocode output</sub></td>
   </tr>
 </table>
-
-[![Language: C](https://img.shields.io/badge/Language-C-555555?style=flat&logo=c&logoColor=white)](https://github.com/Tretboot/STRUDELFORCE)
-[![Platform: Amiga 500 / PC](https://img.shields.io/badge/Platform-Amiga%20500%20%2F%20PC-blue?style=flat)](https://github.com/Tretboot/STRUDELFORCE)
-[![Sound: TFMX + MOD + Strudel](https://img.shields.io/badge/Sound-TFMX%20%2B%20MOD%20%2B%20Strudel-magenta?style=flat)](https://github.com/Tretboot/STRUDELFORCE)
-[![Math: 16.16 Fixed-Point, zero float](https://img.shields.io/badge/Math-16.16%20Fixed--Point-orange?style=flat)](https://github.com/Tretboot/STRUDELFORCE)
-[![Release: v0.3.1](https://img.shields.io/badge/Release-v0.3.1-brightgreen?style=flat)](https://github.com/Tretboot/STRUDELFORCE/releases/tag/v0.3.1)
-
-- 🎮 **Authentic constraints** — built for real Amiga hardware limits: 512 KB Chip-RAM, OCS/AGA bitplanes, Copper lists, PAL 50 Hz VBlank timing.
-- 🔊 **Hybrid sound engine** — Chris Hülsbeck-style TFMX Professional, ProTracker MODs, and Strudel/TidalCycles live-coding patterns.
-- 🧊 **2.5D voxels with direction-aware shading** on modern PCs, with bit-parity to the Amiga 500 build.
-- 📦 **Bootable release** — 880 KB OFS floppy image (first bootable test on real A500 OCS / WinUAE) plus Windows & Linux packages: [v0.3.1 download](https://github.com/Tretboot/STRUDELFORCE/releases/tag/v0.3.1).
-
-👉 Check it out: **[Tretboot/STRUDELFORCE](https://github.com/Tretboot/STRUDELFORCE)** · ▶️ [Play the demo build](https://github.com/Tretboot/STRUDELFORCE/releases/tag/v0.3.1)
 
 ---
 
@@ -47,16 +65,6 @@ Also sending upstream fixes to [`evennia/evennia`](https://github.com/evennia/ev
 
 ---
 
-## 🕹️ More Projects
-
-- [**solo_wing_1990**](https://github.com/Tretboot/solo_wing_1990) — 1990s Wing Commander–inspired browser space shooter
-- [**Amiga-Scrolltext-Demo**](https://github.com/Tretboot/Amiga-Scrolltext-Demo) — classic smooth scroller in 68000 Assembly
-- [**HexSnake**](https://github.com/Tretboot/HexSnake) — Snake on a hexagonal playfield
-- [**Schmuggler**](https://github.com/Tretboot/Schmuggler) — Star Wars–style smuggling game in Python
-- [**SGC-Command**](https://github.com/Tretboot/SGC-Command) — strategy/command experiments
-
----
-
 ## 🤖 My AI-Assisted Development Timeline
 
 I've been experimenting with AI-generated and AI-assisted code since 2023 — the same way the field itself evolved: from tiny throwaway test games to full agent-driven projects.
@@ -69,7 +77,7 @@ I've been experimenting with AI-generated and AI-assisted code since 2023 — th
 [Zuf-lligesAbenteuer](https://github.com/Tretboot/Zuf-lligesAbenteuer) — a small game built with ChatGPT o3 mini · [HexSnake](https://github.com/Tretboot/HexSnake)
 
 **2026 — Agent-driven projects**
-[solo_wing_1990](https://github.com/Tretboot/solo_wing_1990) — a full browser shooter · [nudelbar](https://github.com/Tretboot/nudelbar) — a test game for LLM agent teams · [STRUDELFORCE](https://github.com/Tretboot/STRUDELFORCE) — the Amiga-style flagship above
+[SGC-Command](https://github.com/Tretboot/SGC-Command) — a full strategy game built by multi-agent teams across six model generations · [solo_wing_1990](https://github.com/Tretboot/solo_wing_1990) — a full browser shooter · [nudelbar](https://github.com/Tretboot/nudelbar) — a test game for LLM agent teams · [STRUDELFORCE](https://github.com/Tretboot/STRUDELFORCE) — the Amiga-style action game above
 
 *From "can it write hello world?" to coordinated agent teams shipping real games.*
 
