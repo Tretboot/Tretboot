@@ -63,8 +63,8 @@ My Windows x64 Pre-AVX (`BLOOD_CPU=generic`) & GTX 1080 showcase fork of [`anoma
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/FREEPORT-VECTOR/main/docs/screenshots/intro_bloodshot_hero_sheet.png" alt="FREEPORT VECTOR Bloodshot 3D Intro" width="300"/><br/><sub><b>FREEPORT VECTOR × Bloodshot</b> · 46.4s Path-Traced 3D Intro (Blood 0.0.23)</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/FREEPORT-VECTOR/main/docs/screenshots/intro_bloodshot_wren_tinkerer.png" alt="Bloodshot Wren POM & Optical Glass" width="300"/><br/><sub><b>Bloodshot</b> · Curved Canopy, POM Bolts &amp; Waving HD-2D Crew</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/FREEPORT-VECTOR/main/docs/screenshots/intro_bloodshot_storyboard.png" alt="FREEPORT VECTOR Bloodshot 30-Beat Storyboard" width="300"/><br/><sub><b>FREEPORT VECTOR × Bloodshot</b> · 46.4s Director's Cut (All 30 Beats)</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/FREEPORT-VECTOR/main/docs/screenshots/intro_bloodshot_cockpit_hud.png" alt="Bloodshot Cockpit Closing with HUD Projection" width="300"/><br/><sub><b>Bloodshot (Blood 0.0.23)</b> · Cockpit Closing, HD-2D Nova &amp; HUD Projection</sub></td>
     <td align="center"><img src="https://raw.githubusercontent.com/Tretboot/FREEPORT-VECTOR/main/docs/screenshots/v012_3d_landing.png" alt="FREEPORT VECTOR v0.1.2 3D Landing" width="300"/><br/><sub><b>FREEPORT VECTOR</b> · Playable v0.1.2 (3D Landing &amp; Seed Galaxy)</sub></td>
   </tr>
   <tr>
